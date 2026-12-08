@@ -1,0 +1,18 @@
+ACTIVIDAD SST - PROYECTO PARA VISUAL STUDIO / VISUAL STUDIO CODE
+
+CONTENIDO
+- index.html: página web principal.
+- fotos/: fotografías compartidas para la actividad.
+- La página utiliza rutas relativas; no necesita internet ni instalar librerías.
+
+CÓMO ABRIR
+1. Descomprime el archivo ZIP.
+2. Abre la carpeta Actividad_SST_Visual desde Visual Studio Code o Visual Studio.
+3. Abre index.html.
+4. Puedes ejecutarlo abriendo index.html en Chrome, Edge o Firefox.
+   En Visual Studio Code también puedes usar una extensión de servidor local si la tienes instalada.
+
+IMPORTANTE
+- No muevas la carpeta fotos fuera de la carpeta donde está index.html.
+- El punto ecológico se muestra dos veces porque la actividad solicita dos fotografías del Tema 1 y se autorizó repetir esa imagen.
+- En el Tema 4, algunas fotos son contextuales y no prueban por sí solas una exposición. Revisa las notas de cada categoría y completa evidencia específica si el instructor la exige.
